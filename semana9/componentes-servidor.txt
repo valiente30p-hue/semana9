@@ -1,0 +1,5 @@
+Sistema operativo: Es el software base que administra los recursos del equipo, permite que el servidor funcione y se comunique con el hardware y los usuarios.
+Node.js: Entorno que permite ejecutar código JavaScript en el servidor, fuera del navegador.
+Aplicación server.js: Es el archivo principal donde definimos las rutas, lógica y respuestas que entregará el servidor.
+Puerto: Punto de conexión numérico por donde el servidor recibe y atiende las solicitudes de los usuarios (ej: 3000).
+Logs: Registros que guardan todo lo que ocurre en el servidor, útiles para detectar errores y monitorear su funcionamiento.

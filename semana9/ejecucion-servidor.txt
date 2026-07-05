@@ -1,0 +1,6 @@
+cuando visito la ruta el servidor recibe la solicitud, procesa la peticion y devuelve una respuesta en formato JSON confirmando su funcionamiento, tal como se indica.
+
+{
+  "estado": "Servidor funcionando",
+  "servicio": "API comunitaria"
+}

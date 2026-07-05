@@ -1,0 +1,12 @@
+Es importante que las plataformas tecnológicas que usan comunidades funcionen de manera estable y segura en un servidor 
+porque de ello depende la confianza y la participación de sus usuarios. La estabilidad garantiza que los servicios estén disponibles en todo momento,
+evitando interrupciones que puedan afectar procesos críticos como votaciones, consultas o el intercambio de información.
+Una caída del servidor no solo es un problema técnico, también debilita la credibilidad de la plataforma y desmotiva a la comunidad.
+
+La seguridad, por su parte, protege la información y la privacidad de los participantes. Controlar accesos, a
+signar permisos adecuados y prevenir amenazas informáticas asegura que los datos no sean manipulados ni expuestos a terceros.
+Además, un servidor seguro evita ataques que podrían comprometer la integridad del sistema y la confianza colectiva.
+
+En conjunto, la estabilidad operativa y la seguridad digital convierten a la plataforma en un espacio confiable, transparente y sostenible,
+donde los usuarios pueden participar con tranquilidad y certeza de que sus aportes están protegidos. 
+Esa combinación es la base para que la comunidad se mantenga activa y comprometida.
